@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+niva_db/
+test_db/
+.env
+.DS_Store
+verification/
